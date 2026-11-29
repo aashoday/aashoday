@@ -8,7 +8,7 @@ I enjoy exploring research ideas and contributing to open-source software.
 ---
 
 ### Skills
-[![Skills](https://skillicons.dev/icons?i=python,cpp,pytorch,sklearn,docker,git,github)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,cpp,bash,pytorch,sklearn,fastapi,docker,git,github,gcp)](https://skillicons.dev)
 
 ---
 
