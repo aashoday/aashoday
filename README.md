@@ -1,10 +1,5 @@
 ![aashoday](assets/10%20·%20Electric%20Type.svg)
 
-### Hello,
-My name is **Aashoday Surwade**, I am a machine learning engineer interested in deep learning, time series analysis, and building practical ML systems.
-
-I enjoy exploring research ideas and contributing to open-source software.
-
 ---
 
 ### Skills
