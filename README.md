@@ -1,4 +1,4 @@
-![aashoday](assets/banner.svg)
+![aashoday](assets/banner-readme.svg)
 
 ---
 
