@@ -1,4 +1,4 @@
-![aashoday](assets/10%20·%20Electric%20Type.svg)
+![aashoday](assets/banner.svg)
 
 ---
 
