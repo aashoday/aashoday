@@ -3,15 +3,21 @@
 ---
 
 ### Skills
-[![Skills](https://skillicons.dev/icons?i=python,rust,pytorch,sklearn,fastapi,docker,git,github)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,rust,pytorch,sklearn,fastapi,docker,git,github,gcp,supabase)](https://skillicons.dev)
+
+---
+
+### Contributing to
+
+- [aeon](https://github.com/aeon-toolkit/aeon) - A toolkit for time series machine learning and deep learning.
+- [kividb](https://github.com/kividbio/kividb) - A fast, multi-threaded Redis® and Valkey alternative written in Rust.
 
 ---
 
 ### Currently working on
 
-- [aeon](https://github.com/aeon-toolkit/aeon) - A toolkit for time series machine learning and deep learning.
 - [sanket](https://github.com/aashoday/sanket) - Continuous Indian Sign Language recognition and translation.
-- [crosstrace](https://github.com/aashoday/crosstrace) - A Python project focused on cross-package error traceback analysis and debugging.
+- [crosstrace](https://github.com/aashoday/crosstrace) - Cross-package error traceback analysis and debugging.
 
 ---
 
