@@ -14,7 +14,7 @@
 
 ---
 
-### Currently working on
+### Building 
 
 - [sanket](https://github.com/aashoday/sanket) - Continuous Indian Sign Language recognition and translation.
 - [crosstrace](https://github.com/aashoday/crosstrace) - Cross-package error traceback analysis and debugging.
